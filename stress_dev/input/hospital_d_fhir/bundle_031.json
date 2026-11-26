@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-031",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-031",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">मीरा शर्मा (D/o Dinesh), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "53-8987-2539-8839"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100063"
+          }
+        ],
+        "name": [
+          {
+            "text": "Meera Sharma",
+            "family": "Sharma",
+            "given": [
+              "Meera"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.17434E+09"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2015-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-031",
+        "status": "finished",
+        "period": {
+          "start": "2024-11-10",
+          "end": "2024-11-24"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ramesh Kulkarni"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-031",
+        "code": {
+          "text": "Dengue Fever"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-031",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Dolo 650 mg BD x 5 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-031",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIE1lZXJhIFNoYXJtYSBQaG9uZTogOTE3NDM0ODA4MyBBQkhBOiA1My04OTg3LTI1MzktODgzOQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

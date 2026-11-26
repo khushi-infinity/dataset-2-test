@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-006",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-006",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">गीता ठाकुर (W/o Mahesh), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "28-1217-8496-3792"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100013"
+          }
+        ],
+        "name": [
+          {
+            "text": "Geeta Thakur",
+            "family": "Thakur",
+            "given": [
+              "Geeta"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0948 326 5816"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1946-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-006",
+        "status": "finished",
+        "period": {
+          "start": "2024-06-05",
+          "end": "2024-06-18"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ramesh Kulkarni"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-006",
+        "code": {
+          "text": "Essential Hypertension"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-006",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Ramipril 5 mg OD x 30 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-006",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEdlZXRhIFRoYWt1ciBQaG9uZTogOTQ4MzI2NTgxNiBBQkhBOiAyOC0xMjE3LTg0OTYtMzc5Mg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

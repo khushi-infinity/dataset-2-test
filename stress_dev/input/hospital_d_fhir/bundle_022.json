@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-022",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-022",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">सुरेश आरिफ (C/O Salim), Bhitargaon 209209</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "30-5134-9214-2812"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100045"
+          }
+        ],
+        "name": [
+          {
+            "text": "Suresh Arif",
+            "family": "Arif",
+            "given": [
+              "Suresh"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.13206E+09"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1986-06-15",
+        "address": [
+          {
+            "city": "Bhitargaon",
+            "district": "Kanpur Nagar",
+            "postalCode": "209209"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-022",
+        "status": "finished",
+        "period": {
+          "start": "2024-05-27",
+          "end": "2024-06-02"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ramesh Kulkarni"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-022",
+        "code": {
+          "text": "Enteric Fever (Typhoid)"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-022",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Dolo 650 mg BD x 5 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-022",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFN1cmVzaCBBcmlmIFBob25lOiA5MTMyMDY2Nzc1IEFCSEE6IDMwLTUxMzQtOTIxNC0yODEy"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

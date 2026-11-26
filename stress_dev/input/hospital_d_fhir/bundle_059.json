@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-059",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-059",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">नेहा कुलकर्णी (D/o Kishore), Khera Khurd 226101</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "55-6201-8924-9291"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100119"
+          }
+        ],
+        "name": [
+          {
+            "text": "Neha Kulkarni",
+            "family": "Kulkarni",
+            "given": [
+              "Neha"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9722017409"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1962-06-15",
+        "address": [
+          {
+            "city": "Khera Khurd",
+            "district": "Lucknow",
+            "postalCode": "226101"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-059",
+        "status": "finished",
+        "period": {
+          "start": "2025-06-09",
+          "end": "2025-06-19"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-059",
+        "code": {
+          "text": "Enteric Fever (Typhoid)"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-059",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-059",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIE5laGEgS3Vsa2FybmkgUGhvbmU6IDk3MjIwMTc0MDkgQUJIQTogNTUtNjIwMS04OTI0LTkyOTE="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

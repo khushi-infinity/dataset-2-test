@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-033",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-033",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">अनील बेगम (C/O Salim), Khera Khurd 226101</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "88-6465-8653-6569"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100067"
+          }
+        ],
+        "name": [
+          {
+            "text": "Anil Begum",
+            "family": "Begum",
+            "given": [
+              "Anil"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0958 042 1092"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2013-06-15",
+        "address": [
+          {
+            "city": "Khera Khurd",
+            "district": "Lucknow",
+            "postalCode": "226101"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-033",
+        "status": "finished",
+        "period": {
+          "start": "2024-07-12",
+          "end": "2024-07-23"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-033",
+        "code": {
+          "text": "Essential Hypertension"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-033",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Ramipril 5 mg OD x 30 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-033",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEFuaWwgQmVndW0gUGhvbmU6IDk1ODA0MjEwOTIgQUJIQTogODgtNjQ2NS04NjUzLTY1Njk="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

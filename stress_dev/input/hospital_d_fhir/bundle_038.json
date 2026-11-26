@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-038",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-038",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">आशा रानी (D/o Salim), Prayagraj Civil Lines 211001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "85-6361-9427-8022"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100077"
+          }
+        ],
+        "name": [
+          {
+            "text": "Asha Rani",
+            "family": "Rani",
+            "given": [
+              "Asha"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9489750381"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2012-06-15",
+        "address": [
+          {
+            "city": "Prayagraj Civil Lines",
+            "district": "Prayagraj",
+            "postalCode": "211001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-038",
+        "status": "finished",
+        "period": {
+          "start": "2025-06-01",
+          "end": "2025-06-07"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Meenakshi Sundaram"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-038",
+        "code": {
+          "text": "Acute Bronchitis"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-038",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Metformin 500 mg BD"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-038",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEFzaGEgUmFuaSBQaG9uZTogOTQ4OTc1MDM4MSBBQkhBOiA4NS02MzYxLTk0MjctODAyMg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

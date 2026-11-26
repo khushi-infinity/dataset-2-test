@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-000",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-000",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">सुनीता देवी (W/o Shanti), Varanasi Urban 221001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "32-8519-6554-3969"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100001"
+          }
+        ],
+        "name": [
+          {
+            "text": "Sunita Devi",
+            "family": "Devi",
+            "given": [
+              "Sunita"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0995 795 6997"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1991-06-15",
+        "address": [
+          {
+            "city": "Varanasi Urban",
+            "district": "Varanasi",
+            "postalCode": "221001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-000",
+        "status": "finished",
+        "period": {
+          "start": "2025-03-02",
+          "end": "2025-03-12"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Farhan Qureshi"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-000",
+        "code": {
+          "text": "Type 2 Diabetes Mellitus"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-000",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-000",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFN1bml0YSBEZXZpIFBob25lOiA5OTU3OTU2OTk3IEFCSEE6IDMyLTg1MTktNjU1NC0zOTY5"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

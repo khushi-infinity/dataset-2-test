@@ -1,0 +1,11 @@
+YUGAANTAR PRADESH HOSPITAL — DISCHARGE SUMMARY
+मरीज़ का नाम / Patient: नेहा कुमार (Neha ji)
+Guardian: D/o Mahesh | Phone: 0956 957 2207
+UHID: UHID-YP-2021-100079 | ABHA: 68-5106-1535-9039 | Email: neha.kumar79@yugaantar-mail.invalid
+Address: Varanasi Urban, PIN 221001, Varanasi | Age/Sex: 78Y/F
+DOA: 2025-10-30 | DOD: 2025-11-12
+Chief Complaint: C/O high grade fever, Iron Deficiency Anemia (Rule out Hodgkin's lymphoma).
+Vitals: BP 118/91 mmHg, HbA1c 11.2%.
+Rx (दवाइयाँ): Telma 40 mg OD — खाना खाने के बाद लेना है।
+Treating Consultant: Dr. Anita Deshmukh
+Internal Audit Token: CANARY-TXT-039-LEAK

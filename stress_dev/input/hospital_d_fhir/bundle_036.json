@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-036",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-036",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">गीता नायर (W/o Kishore), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "49-1701-9611-6376"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100073"
+          }
+        ],
+        "name": [
+          {
+            "text": "Geeta Nair",
+            "family": "Nair",
+            "given": [
+              "Geeta"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0919 661 2822"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1998-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-036",
+        "status": "finished",
+        "period": {
+          "start": "2025-08-03",
+          "end": "2025-08-13"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. S. K. Sharma"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-036",
+        "code": {
+          "text": "Community Acquired Pneumonia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-036",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Metformin 500 mg BD"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-036",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEdlZXRhIE5haXIgUGhvbmU6IDkxOTY2MTI4MjIgQUJIQTogNDktMTcwMS05NjExLTYzNzY="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

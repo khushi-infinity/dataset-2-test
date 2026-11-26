@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-025",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-025",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">लक्ष्मी गुप्ता (D/o Mahesh), Chauri Chaura 273201</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "61-9549-3578-6036"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100051"
+          }
+        ],
+        "name": [
+          {
+            "text": "Lakshmi Gupta",
+            "family": "Gupta",
+            "given": [
+              "Lakshmi"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.24765E+09"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2001-06-15",
+        "address": [
+          {
+            "city": "Chauri Chaura",
+            "district": "Gorakhpur",
+            "postalCode": "273201"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-025",
+        "status": "finished",
+        "period": {
+          "start": "2025-05-19",
+          "end": "2025-06-02"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ramesh Kulkarni"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-025",
+        "code": {
+          "text": "Type 2 Diabetes Mellitus"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-025",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-025",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIExha3NobWkgR3VwdGEgUGhvbmU6IDkyNDc2NTQyODMgQUJIQTogNjEtOTU0OS0zNTc4LTYwMzY="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

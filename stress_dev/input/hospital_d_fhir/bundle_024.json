@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-024",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-024",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">दीपक मिश्रा (C/O Rajan), Chauri Chaura 273201</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "78-4387-5402-8798"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100049"
+          }
+        ],
+        "name": [
+          {
+            "text": "Deepak Mishra",
+            "family": "Mishra",
+            "given": [
+              "Deepak"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0983 691 3001"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1973-06-15",
+        "address": [
+          {
+            "city": "Chauri Chaura",
+            "district": "Gorakhpur",
+            "postalCode": "273201"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-024",
+        "status": "finished",
+        "period": {
+          "start": "2025-02-23",
+          "end": "2025-03-13"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Farhan Qureshi"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-024",
+        "code": {
+          "text": "Dengue Fever"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-024",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Glycomet-GP 1 mg 1-0-1"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-024",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIERlZXBhayBNaXNocmEgUGhvbmU6IDk4MzY5MTMwMDEgQUJIQTogNzgtNDM4Ny01NDAyLTg3OTg="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

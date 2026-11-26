@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-044",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-044",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">दीपक सिद्दीकी (C/O Mohan), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "58-5062-1903-6415"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100089"
+          }
+        ],
+        "name": [
+          {
+            "text": "Deepak Siddiqui",
+            "family": "Siddiqui",
+            "given": [
+              "Deepak"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9455875828"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2022-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-044",
+        "status": "finished",
+        "period": {
+          "start": "2024-09-22",
+          "end": "2024-10-08"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rajeshwar Rao"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-044",
+        "code": {
+          "text": "Community Acquired Pneumonia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-044",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Dolo 650 mg BD x 5 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-044",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIERlZXBhayBTaWRkaXF1aSBQaG9uZTogOTQ1NTg3NTgyOCBBQkhBOiA1OC01MDYyLTE5MDMtNjQxNQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

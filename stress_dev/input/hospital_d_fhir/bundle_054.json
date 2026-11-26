@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-054",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-054",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">दीपक सिद्दीकी (C/O Dinesh), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "78-3558-6264-4117"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100109"
+          }
+        ],
+        "name": [
+          {
+            "text": "Deepak Siddiqui",
+            "family": "Siddiqui",
+            "given": [
+              "Deepak"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0911 522 9294"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2011-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-054",
+        "status": "finished",
+        "period": {
+          "start": "2025-09-16",
+          "end": "2025-09-20"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rajeshwar Rao"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-054",
+        "code": {
+          "text": "Enteric Fever (Typhoid)"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-054",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Pan-D 40 mg 1-0-0 AC"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-054",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIERlZXBhayBTaWRkaXF1aSBQaG9uZTogOTExNTIyOTI5NCBBQkhBOiA3OC0zNTU4LTYyNjQtNDExNw=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

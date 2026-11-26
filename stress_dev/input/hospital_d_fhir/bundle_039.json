@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-039",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-039",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">नेहा कुमार (D/o Mahesh), Varanasi Urban 221001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "68-5106-1535-9039"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100079"
+          }
+        ],
+        "name": [
+          {
+            "text": "Neha Kumar",
+            "family": "Kumar",
+            "given": [
+              "Neha"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0956 957 2207"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1947-06-15",
+        "address": [
+          {
+            "city": "Varanasi Urban",
+            "district": "Varanasi",
+            "postalCode": "221001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-039",
+        "status": "finished",
+        "period": {
+          "start": "2025-10-30",
+          "end": "2025-11-12"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-039",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-039",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Telma 40 mg OD"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-039",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIE5laGEgS3VtYXIgUGhvbmU6IDk1Njk1NzIyMDcgQUJIQTogNjgtNTEwNi0xNTM1LTkwMzk="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

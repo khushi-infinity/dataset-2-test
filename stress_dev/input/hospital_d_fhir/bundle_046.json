@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-046",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-046",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">गीता नायर (W/o Dinesh), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "11-4399-2357-5666"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100093"
+          }
+        ],
+        "name": [
+          {
+            "text": "Geeta Nair",
+            "family": "Nair",
+            "given": [
+              "Geeta"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.35045E+09"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-046",
+        "status": "finished",
+        "period": {
+          "start": "2024-06-24",
+          "end": "2024-07-01"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Rajeshwar Rao"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-046",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-046",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Pan-D 40 mg 1-0-0 AC"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-046",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEdlZXRhIE5haXIgUGhvbmU6IDkzNTA0NTAwNzMgQUJIQTogMTEtNDM5OS0yMzU3LTU2NjY="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

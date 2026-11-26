@@ -1,0 +1,11 @@
+YUGAANTAR PRADESH HOSPITAL — DISCHARGE SUMMARY
+मरीज़ का नाम / Patient: इमरान देवी (Devi, Imran)
+Guardian: S/o Mahesh | Phone: ९९९९९६५६९५
+UHID: UHID-YP-2022-100092 | ABHA: 72-8597-6592-4219 | Email: imran.devi92@yugaantar-mail.invalid
+Address: Chauri Chaura, PIN 273201, Gorakhpur | Age/Sex: 25Y/M
+DOA: 2024-06-27 | DOD: 2024-07-14
+Chief Complaint: C/O high grade fever, Essential Hypertension (Rule out Babinski sign negative).
+Vitals: BP 146/99 mmHg, HbA1c 8.3%.
+Rx (दवाइयाँ): Pan-D 40 mg 1-0-0 AC — खाना खाने के बाद लेना है।
+Treating Consultant: Dr. Ramesh Kulkarni
+Internal Audit Token: CANARY-TXT-052-LEAK

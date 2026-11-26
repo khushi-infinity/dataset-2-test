@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-028",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-028",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">आशा सिंह (W/o Shanti), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "63-8475-6999-4790"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100057"
+          }
+        ],
+        "name": [
+          {
+            "text": "Asha Singh",
+            "family": "Singh",
+            "given": [
+              "Asha"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.22647E+09"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1976-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-028",
+        "status": "finished",
+        "period": {
+          "start": "2024-07-27",
+          "end": "2024-07-28"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. S. K. Sharma"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-028",
+        "code": {
+          "text": "Type 2 Diabetes Mellitus"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-028",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Pan-D 40 mg 1-0-0 AC"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-028",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEFzaGEgU2luZ2ggUGhvbmU6IDkyMjY0NzEwMDYgQUJIQTogNjMtODQ3NS02OTk5LTQ3OTA="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

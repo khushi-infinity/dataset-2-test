@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-009",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-009",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">नेहा कुलकर्णी (S/o Rajan), Varanasi Urban 221001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "89-5846-5831-3782"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100019"
+          }
+        ],
+        "name": [
+          {
+            "text": "Neha Kulkarni",
+            "family": "Kulkarni",
+            "given": [
+              "Neha"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0908 918 9059"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1959-06-15",
+        "address": [
+          {
+            "city": "Varanasi Urban",
+            "district": "Varanasi",
+            "postalCode": "221001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-009",
+        "status": "finished",
+        "period": {
+          "start": "2025-09-11",
+          "end": "2025-09-26"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. S. K. Sharma"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-009",
+        "code": {
+          "text": "Type 2 Diabetes Mellitus"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-009",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Augmentin 625 Duo TDS x 7 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-009",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIE5laGEgS3Vsa2FybmkgUGhvbmU6IDkwODkxODkwNTkgQUJIQTogODktNTg0Ni01ODMxLTM3ODI="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

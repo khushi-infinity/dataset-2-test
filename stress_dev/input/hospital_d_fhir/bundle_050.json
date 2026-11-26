@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-050",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-050",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">सुनीता पटेल (S/o Prakash), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "24-5447-3504-1873"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100101"
+          }
+        ],
+        "name": [
+          {
+            "text": "Sunita Patel",
+            "family": "Patel",
+            "given": [
+              "Sunita"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9312271760"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1992-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-050",
+        "status": "finished",
+        "period": {
+          "start": "2024-05-05",
+          "end": "2024-05-06"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Farhan Qureshi"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-050",
+        "code": {
+          "text": "Essential Hypertension"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-050",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Metformin 500 mg BD"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-050",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFN1bml0YSBQYXRlbCBQaG9uZTogOTMxMjI3MTc2MCBBQkhBOiAyNC01NDQ3LTM1MDQtMTg3Mw=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

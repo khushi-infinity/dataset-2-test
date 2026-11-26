@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-056",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-056",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">गीता नायर (W/o Rajan), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "12-8821-8888-7400"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100113"
+          }
+        ],
+        "name": [
+          {
+            "text": "Geeta Nair",
+            "family": "Nair",
+            "given": [
+              "Geeta"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9681068311"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1989-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-056",
+        "status": "finished",
+        "period": {
+          "start": "2025-05-21",
+          "end": "2025-05-30"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Meenakshi Sundaram"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-056",
+        "code": {
+          "text": "Acute Viral Gastroenteritis"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-056",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Augmentin 625 Duo TDS x 7 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-056",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIEdlZXRhIE5haXIgUGhvbmU6IDk2ODEwNjgzMTEgQUJIQTogMTItODgyMS04ODg4LTc0MDA="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-045",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-045",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">लक्ष्मी अय्यर (S/o Dinesh), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "20-6252-7833-6956"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100091"
+          }
+        ],
+        "name": [
+          {
+            "text": "Lakshmi Iyer",
+            "family": "Iyer",
+            "given": [
+              "Lakshmi"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0900 105 3655"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1952-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-045",
+        "status": "finished",
+        "period": {
+          "start": "2024-07-05",
+          "end": "2024-07-14"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Meenakshi Sundaram"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-045",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-045",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Atorva 20 mg HS"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-045",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIExha3NobWkgSXllciBQaG9uZTogOTAwMTA1MzY1NSBBQkhBOiAyMC02MjUyLTc4MzMtNjk1Ng=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

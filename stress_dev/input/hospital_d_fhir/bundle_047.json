@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-047",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-047",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">पूजा चौधरी (W/o Salim), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "49-5036-5306-3485"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100095"
+          }
+        ],
+        "name": [
+          {
+            "text": "Pooja Chaudhary",
+            "family": "Chaudhary",
+            "given": [
+              "Pooja"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9015257051"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1984-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-047",
+        "status": "finished",
+        "period": {
+          "start": "2025-06-10",
+          "end": "2025-06-14"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-047",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-047",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Ecosprin 75 mg OD"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-047",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFBvb2phIENoYXVkaGFyeSBQaG9uZTogOTAxNTI1NzA1MSBBQkhBOiA0OS01MDM2LTUzMDYtMzQ4NQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

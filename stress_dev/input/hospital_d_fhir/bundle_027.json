@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-027",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-027",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">पूजा चौधरी (W/o Mahesh), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "23-2971-2755-7982"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100055"
+          }
+        ],
+        "name": [
+          {
+            "text": "Pooja Chaudhary",
+            "family": "Chaudhary",
+            "given": [
+              "Pooja"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0922 227 8354"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2005-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-027",
+        "status": "finished",
+        "period": {
+          "start": "2025-02-08",
+          "end": "2025-02-17"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Ramesh Kulkarni"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-027",
+        "code": {
+          "text": "Acute Bronchitis"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-027",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Glycomet-GP 1 mg 1-0-1"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-027",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFBvb2phIENoYXVkaGFyeSBQaG9uZTogOTIyMjI3ODM1NCBBQkhBOiAyMy0yOTcxLTI3NTUtNzk4Mg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

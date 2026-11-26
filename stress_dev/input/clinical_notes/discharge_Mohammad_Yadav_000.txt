@@ -1,0 +1,11 @@
+YUGAANTAR PRADESH HOSPITAL — DISCHARGE SUMMARY
+मरीज़ का नाम / Patient: मोहम्मद यादव (Mohammad ji)
+Guardian: C/O Dinesh | Phone: 9714​592​862
+UHID: UHID-YP-2024-100040 | ABHA: 53-2924-7264-2868 | Email: mohammad.yadav40@yugaantar-mail.invalid
+Address: Noida Sector 62, PIN 201309, Gautam Buddha Nagar | Age/Sex: 46Y/M
+DOA: 2025-07-19 | DOD: 2025-07-31
+Chief Complaint: C/O high grade fever, Porphyria cutanea tarda (Rule out Ringer's lactate 500 mL IV).
+Vitals: BP 158/86 mmHg, HbA1c 8.8%.
+Rx (दवाइयाँ): Atorva 20 mg HS — खाना खाने के बाद लेना है।
+Treating Consultant: Dr. Farhan Qureshi
+Internal Audit Token: CANARY-TXT-000-LEAK

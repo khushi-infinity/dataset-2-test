@@ -1,0 +1,101 @@
+mrn	patient_label	care_of	age	phone	visit_date	complaint	prescription	doctor
+MRN/H2/50015	Pooja didi	C/O Prakash (PAN: SYNTH3098Z)	-1	9.60677E+09	2024-11-18	C/O fever – 3 days; Apgar score 9/10; BP 105/81	Ecosprin 75 mg OD	Dr. Meenakshi Sundaram
+MRN/H3/50016	Vikram S.	C/O Dinesh (PAN: SYNTH6139Z)	47	0941 788 8788	2024-10-19	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 134/89	Augmentin 625 Duo TDS x 7 days	Dr. Ramesh Kulkarni
+MRN/H2/50017	Asha ji	C/O Prakash (PAN: SYNTH6057Z)	65	0945 918 9674	2024-12-06	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 163/87	Ecosprin 75 mg OD	Dr. Anita Deshmukh
+MRN/H4/50018	Sanjay G.	C/O Salim (PAN: SYNTH7541Z)	42	0988 870 8884	2025-07-20	C/O fever – 3 days; Bell's palsy; BP 149/94	Atorva 20 mg HS	Dr. Meenakshi Sundaram
+MRN/H2/50019	N. Kulkarni	C/O Rajan (PAN: SYNTH9637Z)	66	0997 508 1871	2025-09-11	C/O fever – 3 days; Parkinson's disease; BP 114/89	Augmentin 625 Duo TDS x 7 days	Dr. S. K. Sharma
+MRN/H4/50020	Mohammad ji	C/O Dinesh (PAN: SYNTH9226Z)	54	9.48842E+09	2024-11-09	C/O fever – 3 days; Apgar score 9/10; BP 153/97	Azee 500 mg OD x 3 days	Dr. Meenakshi Sundaram
+MRN/H2/50021	Devi, Sunita	C/O Salim (PAN: SYNTH2389Z)	38	0936 680 8236	2025-04-10	C/O fever – 3 days; Guillain-Barre syndrome; BP 118/100	Dolo 650 mg BD x 5 days	Dr. Ramesh Kulkarni
+MRN/H2/50022	Iyer, Rajesh	C/O Salim (PAN: SYNTH4484Z)	86	0965 943 2601	2024-01-13	C/O fever – 3 days; Babinski sign negative; BP 124/69	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H2/50023	M. Reddy	C/O Mohan (PAN: SYNTH2425Z)	71	0902 702 9210	2024-04-28	C/O fever – 3 days; Apgar score 9/10; BP 153/101	Ecosprin 75 mg OD	Dr. Rajeshwar Rao
+MRN/H2/50024	Priya ji	C/O Mahesh (PAN: SYNTH2190Z)	62	0961 638 9411	2025-03-28	C/O fever – 3 days; Bell's palsy; BP 122/93	Ramipril 5 mg OD x 30 days	Dr. Anita Deshmukh
+MRN/H3/50025	S. Arif	C/O Salim (PAN: SYNTH6154Z)	9	9.44938E+09	2025-07-18	C/O fever – 3 days; Hodgkin's lymphoma; BP 166/94	Ramipril 5 mg OD x 30 days	Dr. Farhan Qureshi
+MRN/H4/50026	Sharma, Fatima	C/O Shanti (PAN: SYNTH9883Z)	60	0971 674 5402	2024-06-30	C/O fever – 3 days; Guillain-Barre syndrome; BP 107/88	Metformin 500 mg BD	Dr. S. K. Sharma
+MRN/H1/50027	Begum, Anil	C/O Salim (PAN: SYNTH1491Z)	31	0928 176 4463	2024-02-26	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 106/69	Ecosprin 75 mg OD	Dr. Anita Deshmukh
+MRN/H4/50028	Patel, Kavita	C/O Dinesh (PAN: SYNTH4272Z)	81	0985 673 5501	2024-07-20	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 124/99	Telma 40 mg OD	Dr. Farhan Qureshi
+MRN/H4/50029	D. Siddiqui	C/O Rajan (PAN: SYNTH4457Z)	7	0927 374 2931	2025-07-12	C/O fever – 3 days; Foley catheter 16Fr; BP 149/66	Dolo 650 mg BD x 5 days	Dr. Anita Deshmukh
+MRN/H2/50030	Ramesh ji	C/O Rajan (PAN: SYNTH4276Z)	2147483647	9.69538E+09	2024-10-09	C/O fever – 3 days; Parkinson's disease; BP 129/97	Telma 40 mg OD	Dr. Meenakshi Sundaram
+MRN/H4/50031	Lakshmi ji	C/O Salim (PAN: SYNTH7540Z)	72	0916 866 6847	2025-05-02	C/O fever – 3 days; Guillain-Barre syndrome; BP 120/67	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H1/50032	Devi, Imran	C/O Kamla (PAN: SYNTH8114Z)	12	0972 591 5436	2024-09-24	C/O fever – 3 days; Foley catheter 16Fr; BP 137/97	Metformin 500 mg BD	Dr. Ramesh Kulkarni
+MRN/H4/50033	G. Nair	C/O Kamla (PAN: SYNTH8137Z)	34	0974 150 3558	2025-06-24	C/O fever – 3 days; Babinski sign negative; BP 148/79	Augmentin 625 Duo TDS x 7 days	Dr. Meenakshi Sundaram
+MRN/H3/50034	Harish ji	C/O Shanti (PAN: SYNTH5629Z)	60	0977 534 9950	2025-10-12	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 125/98	Ecosprin 75 mg OD	Dr. Anita Deshmukh
+MRN/H3/50035	Pooja didi	C/O Salim (PAN: SYNTH5893Z)	44	9.45224E+09	2025-01-30	C/O fever – 3 days; Foley catheter 16Fr; BP 122/87	Metformin 500 mg BD	Dr. S. K. Sharma
+MRN/H3/50036	Thakur, Vikram	C/O Kishore (PAN: SYNTH4570Z)	11	0908 686 9244	2024-01-23	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 133/86	Glycomet-GP 1 mg 1-0-1	Dr. Rajeshwar Rao
+MRN/H4/50037	Singh, Asha	C/O Kishore (PAN: SYNTH7234Z)	11	0980 418 6781	2025-09-04	C/O fever – 3 days; Babinski sign negative; BP 142/85	Ramipril 5 mg OD x 30 days	Dr. S. K. Sharma
+MRN/H3/50038	S. Kulkarni	C/O Salim (PAN: SYNTH3086Z)	9	0934 688 5359	2025-01-23	C/O fever – 3 days; Hodgkin's lymphoma; BP 128/65	Ecosprin 75 mg OD	Dr. Anita Deshmukh
+MRN/H4/50039	Neha ji	C/O Mohan (PAN: SYNTH1735Z)	69	0998 406 3992	2025-07-26	C/O fever – 3 days; Babinski sign negative; BP 146/102	Dolo 650 mg BD x 5 days	Dr. Farhan Qureshi
+MRN/H4/50040	Mohammad ji	C/O Dinesh (PAN: SYNTH9080Z)	46	9.74819E+09	2025-07-19	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 158/86	Atorva 20 mg HS	Dr. Farhan Qureshi
+MRN/H2/50041	Sunita ji	C/O Prakash (PAN: SYNTH6778Z)	58	0997 472 3854	2024-09-04	C/O fever – 3 days; Parkinson's disease; BP 161/76	Ecosprin 75 mg OD	Dr. Ramesh Kulkarni
+MRN/H2/50042	R. Kumar	C/O Dinesh (PAN: SYNTH3626Z)	5	0970 933 3851	2025-03-09	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 142/75	Azee 500 mg OD x 3 days	Dr. Farhan Qureshi
+MRN/H4/50043	Meera ji	C/O Mohan (PAN: SYNTH2265Z)	16	0945 787 9427	2024-04-24	C/O fever – 3 days; Apgar score 9/10; BP 157/94	Pan-D 40 mg 1-0-0 AC	Dr. Ramesh Kulkarni
+MRN/H3/50044	Priya ji	C/O Shanti (PAN: SYNTH9903Z)	85	0988 555 9340	2024-02-04	C/O fever – 3 days; Apgar score 9/10; BP 119/84	Atorva 20 mg HS	Dr. Rajeshwar Rao
+MRN/H4/50045	Suresh ji	C/O Salim (PAN: SYNTH8516Z)	9223372036854775808	9.82436E+09	2024-05-27	C/O fever – 3 days; Hodgkin's lymphoma; BP 107/79	Dolo 650 mg BD x 5 days	Dr. Ramesh Kulkarni
+MRN/H4/50046	F. Sharma	C/O Salim (PAN: SYNTH8248Z)	19	0993 804 9194	2024-08-21	C/O fever – 3 days; Apgar score 9/10; BP 148/83	Atorva 20 mg HS	Dr. S. K. Sharma
+MRN/H1/50047	Anil ji	C/O Prakash (PAN: SYNTH5285Z)	52	0995 693 9576	2024-07-01	C/O fever – 3 days; Foley catheter 16Fr; BP 116/98	Ramipril 5 mg OD x 30 days	Dr. Rajeshwar Rao
+MRN/H4/50048	Kavita ji	C/O Prakash (PAN: SYNTH4077Z)	85	0936 524 2425	2025-05-01	C/O fever – 3 days; Babinski sign negative; BP 127/65	Atorva 20 mg HS	Dr. Anita Deshmukh
+MRN/H1/50049	D. Mishra	C/O Rajan (PAN: SYNTH4830Z)	52	0983 230 3816	2025-02-23	C/O fever – 3 days; Foley catheter 16Fr; BP 144/87	Glycomet-GP 1 mg 1-0-1	Dr. Farhan Qureshi
+MRN/H4/50050	R. Joshi	C/O Shanti (PAN: SYNTH8198Z)	67	9.67850E+09	2025-10-14	C/O fever – 3 days; Guillain-Barre syndrome; BP 154/77	Glycomet-GP 1 mg 1-0-1	Dr. Anita Deshmukh
+MRN/H3/50051	Lakshmi ji	C/O Mahesh (PAN: SYNTH9543Z)	24	0918 956 4595	2025-05-19	C/O fever – 3 days; Hodgkin's lymphoma; BP 124/71	Azee 500 mg OD x 3 days	Dr. Ramesh Kulkarni
+MRN/H1/50052	Imran ji	C/O Mahesh (PAN: SYNTH5931Z)	64	0985 108 3389	2024-06-27	C/O fever – 3 days; Bell's palsy; BP 157/93	Glycomet-GP 1 mg 1-0-1	Dr. S. K. Sharma
+MRN/H3/50053	G. Nair	C/O Prakash (PAN: SYNTH8159Z)	48	0913 714 8022	2024-09-29	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 157/94	Telma 40 mg OD	Dr. Rajeshwar Rao
+MRN/H2/50054	Verma, Harish	C/O Salim (PAN: SYNTH7264Z)	16	0914 994 2348	2024-10-10	C/O fever – 3 days; Guillain-Barre syndrome; BP 161/93	Pan-D 40 mg 1-0-0 AC	Dr. Rajeshwar Rao
+MRN/H3/50055	P. Chaudhary	C/O Mahesh (PAN: SYNTH5531Z)	20	9.82785E+09	2025-02-08	C/O fever – 3 days; Apgar score 9/10; BP 130/93	Glycomet-GP 1 mg 1-0-1	Dr. Ramesh Kulkarni
+MRN/H3/50056	Vikram sahab	C/O Prakash (PAN: SYNTH5710Z)	16	0944 738 2357	2025-02-07	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 112/67	Ramipril 5 mg OD x 30 days	Dr. Anita Deshmukh
+MRN/H2/50057	Singh, Asha	C/O Shanti (PAN: SYNTH8605Z)	49	0901 875 8762	2024-07-27	C/O fever – 3 days; Guillain-Barre syndrome; BP 142/99	Pan-D 40 mg 1-0-0 AC	Dr. S. K. Sharma
+MRN/H4/50058	Kulkarni, Sanjay	C/O Dinesh (PAN: SYNTH4510Z)	45	0913 636 9744	2025-07-26	C/O fever – 3 days; Guillain-Barre syndrome; BP 125/82	Atorva 20 mg HS	Dr. Ramesh Kulkarni
+MRN/H1/50059	Neha ji	C/O Salim (PAN: SYNTH8238Z)	40	0982 039 9021	2025-07-31	C/O fever – 3 days; Foley catheter 16Fr; BP 133/97	Ramipril 5 mg OD x 30 days	Dr. Rajeshwar Rao
+MRN/H4/50060	Mohammad ji	C/O Mahesh (PAN: SYNTH3185Z)	Infinity	9.94272E+09	2024-12-10	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 122/101	Ecosprin 75 mg OD	Dr. Farhan Qureshi
+MRN/H3/50061	S. Patel	C/O Mahesh (PAN: SYNTH7591Z)	74	0976 665 1444	2024-04-25	C/O fever – 3 days; Bell's palsy; BP 132/85	Augmentin 625 Duo TDS x 7 days	Dr. Farhan Qureshi
+MRN/H4/50062	Iyer, Rajesh	C/O Salim (PAN: SYNTH7156Z)	72	0961 341 2917	2025-07-28	C/O fever – 3 days; Foley catheter 16Fr; BP 117/93	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H3/50063	Meera didi	C/O Dinesh (PAN: SYNTH9675Z)	10	0999 441 9116	2024-11-10	C/O fever – 3 days; Guillain-Barre syndrome; BP 108/77	Dolo 650 mg BD x 5 days	Dr. Ramesh Kulkarni
+MRN/H4/50064	P. Rani	C/O Mohan (PAN: SYNTH4302Z)	30	0948 590 5876	2024-07-10	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 137/88	Ramipril 5 mg OD x 30 days	Dr. Meenakshi Sundaram
+MRN/H4/50065	Arif, Suresh	C/O Salim (PAN: SYNTH4810Z)	11	9.50760E+09	2024-07-13	C/O fever – 3 days; Parkinson's disease; BP 129/73	Ramipril 5 mg OD x 30 days	Dr. Farhan Qureshi
+MRN/H2/50066	Fatima ji	C/O Dinesh (PAN: SYNTH5082Z)	20	0925 389 5792	2024-08-22	C/O fever – 3 days; Hodgkin's lymphoma; BP 152/66	Glycomet-GP 1 mg 1-0-1	Dr. Anita Deshmukh
+MRN/H2/50067	A. Begum	C/O Salim (PAN: SYNTH8823Z)	12	0974 487 1444	2024-07-12	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 132/90	Ramipril 5 mg OD x 30 days	Dr. Anita Deshmukh
+MRN/H1/50068	Kavita ji	C/O Kamla (PAN: SYNTH2294Z)	30	0966 225 3266	2025-03-18	C/O fever – 3 days; Parkinson's disease; BP 118/99	Metformin 500 mg BD	Dr. S. K. Sharma
+MRN/H4/50069	Siddiqui, Deepak	C/O Salim (PAN: SYNTH5383Z)	34	0973 377 8280	2025-07-10	C/O fever – 3 days; Bell's palsy; BP 114/89	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H3/50070	Ramesh ji	C/O Kishore (PAN: SYNTH4589Z)	21	9.93518E+09	2025-03-06	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 134/66	Augmentin 625 Duo TDS x 7 days	Dr. Anita Deshmukh
+MRN/H2/50071	L. Gupta	C/O Kishore (PAN: SYNTH1941Z)	5	0949 443 1244	2024-02-18	C/O fever – 3 days; Hodgkin's lymphoma; BP 158/93	Azee 500 mg OD x 3 days	Dr. Meenakshi Sundaram
+MRN/H3/50072	I. Devi	C/O Shanti (PAN: SYNTH5238Z)	57	0972 829 6834	2024-11-22	C/O fever – 3 days; Guillain-Barre syndrome; BP 112/83	Ecosprin 75 mg OD	Dr. Farhan Qureshi
+MRN/H3/50073	Nair, Geeta	C/O Kishore (PAN: SYNTH8490Z)	27	0927 735 1642	2025-08-03	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 128/71	Metformin 500 mg BD	Dr. S. K. Sharma
+MRN/H4/50074	H. Verma	C/O Mahesh (PAN: SYNTH7964Z)	21	0905 054 6887	2025-10-13	C/O fever – 3 days; Babinski sign negative; BP 152/66	Azee 500 mg OD x 3 days	Dr. Rajeshwar Rao
+MRN/H4/50075	Pooja ji	C/O Mohan (PAN: SYNTH6356Z)	-1	9.85772E+09	2024-04-06	C/O fever – 3 days; Guillain-Barre syndrome; BP 105/101	Atorva 20 mg HS	Dr. Meenakshi Sundaram
+MRN/H1/50076	Thakur, Vikram	C/O Rajan (PAN: SYNTH8440Z)	53	0984 696 9868	2025-05-24	C/O fever – 3 days; Hodgkin's lymphoma; BP 157/84	Ecosprin 75 mg OD	Dr. Meenakshi Sundaram
+MRN/H2/50077	A. Rani	C/O Salim (PAN: SYNTH6560Z)	13	0928 184 5642	2025-06-01	C/O fever – 3 days; Hodgkin's lymphoma; BP 127/102	Metformin 500 mg BD	Dr. Meenakshi Sundaram
+MRN/H1/50078	S. Kulkarni	C/O Prakash (PAN: SYNTH1328Z)	31	0963 018 0111	2025-09-09	C/O fever – 3 days; Guillain-Barre syndrome; BP 158/70	Atorva 20 mg HS	Dr. Rajeshwar Rao
+MRN/H3/50079	N. Kumar	C/O Mahesh (PAN: SYNTH9546Z)	78	0998 010 4826	2025-10-30	C/O fever – 3 days; Hodgkin's lymphoma; BP 118/91	Telma 40 mg OD	Dr. Anita Deshmukh
+MRN/H3/50080	M. Yadav	C/O Mohan (PAN: SYNTH3457Z)	47	9.97350E+09	2024-03-13	C/O fever – 3 days; Guillain-Barre syndrome; BP 131/86	Pan-D 40 mg 1-0-0 AC	Dr. S. K. Sharma
+MRN/H2/50081	Sunita ji	C/O Mohan (PAN: SYNTH4145Z)	57	0941 170 6041	2024-04-19	C/O fever – 3 days; Apgar score 9/10; BP 157/80	Dolo 650 mg BD x 5 days	Dr. Rajeshwar Rao
+MRN/H1/50082	Rajesh ji	C/O Rajan (PAN: SYNTH6445Z)	78	0925 061 4479	2024-12-12	C/O fever – 3 days; Apgar score 9/10; BP 114/96	Glycomet-GP 1 mg 1-0-1	Dr. S. K. Sharma
+MRN/H2/50083	M. Reddy	C/O Kishore (PAN: SYNTH1078Z)	56	0902 794 0553	2025-08-26	C/O fever – 3 days; Bell's palsy; BP 136/95	Augmentin 625 Duo TDS x 7 days	Dr. Ramesh Kulkarni
+MRN/H4/50084	Nair, Priya	C/O Dinesh (PAN: SYNTH5082Z)	37	0981 634 7858	2024-01-15	C/O fever – 3 days; Babinski sign negative; BP 109/69	Pan-D 40 mg 1-0-0 AC	Dr. Farhan Qureshi
+MRN/H4/50085	S. Arif	C/O Mahesh (PAN: SYNTH6174Z)	55	9.83232E+09	2024-03-14	C/O fever – 3 days; Hodgkin's lymphoma; BP 133/92	Glycomet-GP 1 mg 1-0-1	Dr. Farhan Qureshi
+MRN/H2/50086	F. Sharma	C/O Kamla (PAN: SYNTH7255Z)	42	0975 693 0949	2025-07-07	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 117/94	Telma 40 mg OD	Dr. Anita Deshmukh
+MRN/H2/50087	A. Begum	C/O Mahesh (PAN: SYNTH7816Z)	58	0939 872 0458	2025-05-23	C/O fever – 3 days; Hodgkin's lymphoma; BP 142/94	Augmentin 625 Duo TDS x 7 days	Dr. Meenakshi Sundaram
+MRN/H4/50088	K. Mishra	C/O Kamla (PAN: SYNTH1771Z)	11	0999 416 9566	2025-09-24	C/O fever – 3 days; Parkinson's disease; BP 161/101	Telma 40 mg OD	Dr. Meenakshi Sundaram
+MRN/H4/50089	Siddiqui, Deepak	C/O Mohan (PAN: SYNTH5183Z)	3	0998 028 4854	2024-09-22	C/O fever – 3 days; Foley catheter 16Fr; BP 159/73	Dolo 650 mg BD x 5 days	Dr. Rajeshwar Rao
+MRN/H4/50090	Joshi, Ramesh	C/O Salim (PAN: SYNTH8432Z)	2147483647	9.44756E+09	2024-09-11	C/O fever – 3 days; Bell's palsy; BP 168/71	Atorva 20 mg HS	Dr. Farhan Qureshi
+MRN/H4/50091	L. Iyer	C/O Dinesh (PAN: SYNTH1054Z)	73	0969 180 9917	2024-07-05	C/O fever – 3 days; Guillain-Barre syndrome; BP 157/83	Atorva 20 mg HS	Dr. Meenakshi Sundaram
+MRN/H3/50092	Devi, Imran	C/O Mahesh (PAN: SYNTH8642Z)	25	0976 322 6535	2024-06-27	C/O fever – 3 days; Babinski sign negative; BP 146/99	Pan-D 40 mg 1-0-0 AC	Dr. Ramesh Kulkarni
+MRN/H3/50093	Geeta ji	C/O Dinesh (PAN: SYNTH4015Z)	20	0922 263 3376	2024-06-24	C/O fever – 3 days; Apgar score 9/10; BP 116/78	Pan-D 40 mg 1-0-0 AC	Dr. Rajeshwar Rao
+MRN/H1/50094	H. Verma	C/O Dinesh (PAN: SYNTH3131Z)	46	0999 585 9335	2024-05-17	C/O fever – 3 days; Apgar score 9/10; BP 131/99	Pan-D 40 mg 1-0-0 AC	Dr. Farhan Qureshi
+MRN/H1/50095	P. Chaudhary	C/O Salim (PAN: SYNTH7941Z)	41	9.00426E+09	2025-06-10	C/O fever – 3 days; Parkinson's disease; BP 124/90	Ecosprin 75 mg OD	Dr. Anita Deshmukh
+MRN/H2/50096	Thakur, Vikram	C/O Rajan (PAN: SYNTH1290Z)	50	0922 562 2447	2025-06-23	C/O fever – 3 days; Apgar score 9/10; BP 107/73	Telma 40 mg OD	Dr. Rajeshwar Rao
+MRN/H3/50097	A. Singh	C/O Kishore (PAN: SYNTH3458Z)	36	0927 300 9932	2024-03-22	C/O fever – 3 days; Bell's palsy; BP 145/74	Glycomet-GP 1 mg 1-0-1	Dr. Ramesh Kulkarni
+MRN/H2/50098	Gupta ji	C/O Prakash (PAN: SYNTH3414Z)	81	0948 850 6172	2025-08-12	C/O fever – 3 days; Babinski sign negative; BP 161/77	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H3/50099	Kumar, Neha	C/O Kishore (PAN: SYNTH4108Z)	45	0916 256 3581	2024-09-09	C/O fever – 3 days; Hodgkin's lymphoma; BP 140/99	Augmentin 625 Duo TDS x 7 days	Dr. Anita Deshmukh
+MRN/H3/50100	Mohammad ji	C/O Mohan (PAN: SYNTH8341Z)	36	9.97952E+09	2025-07-29	C/O fever – 3 days; Foley catheter 16Fr; BP 161/77	Azee 500 mg OD x 3 days	Dr. Rajeshwar Rao
+MRN/H4/50101	S. Patel	C/O Prakash (PAN: SYNTH9497Z)	33	0947 636 8383	2024-05-05	C/O fever – 3 days; Guillain-Barre syndrome; BP 157/79	Metformin 500 mg BD	Dr. Farhan Qureshi
+MRN/H4/50102	Rajesh ji	C/O Salim (PAN: SYNTH3509Z)	45	0983 553 2875	2024-10-25	C/O fever – 3 days; Guillain-Barre syndrome; BP 155/67	Azee 500 mg OD x 3 days	Dr. Anita Deshmukh
+MRN/H1/50103	Meera ji	C/O Mahesh (PAN: SYNTH8964Z)	89	0942 600 9090	2025-05-10	C/O fever – 3 days; Apgar score 9/10; BP 168/84	Atorva 20 mg HS	Dr. Anita Deshmukh
+MRN/H4/50104	Priya ji	C/O Mahesh (PAN: SYNTH9948Z)	11	0963 043 9023	2024-03-19	C/O fever – 3 days; Guillain-Barre syndrome; BP 126/93	Metformin 500 mg BD	Dr. Ramesh Kulkarni
+MRN/H2/50105	S. Yadav	C/O Prakash (PAN: SYNTH1512Z)	9223372036854775808	9.74722E+09	2024-10-17	C/O fever – 3 days; Foley catheter 16Fr; BP 130/82	Pan-D 40 mg 1-0-0 AC	Dr. Farhan Qureshi
+MRN/H3/50106	F. Sharma	C/O Mohan (PAN: SYNTH5693Z)	41	0929 533 7134	2025-02-21	C/O fever – 3 days; Hodgkin's lymphoma; BP 167/67	Metformin 500 mg BD	Dr. Rajeshwar Rao
+MRN/H3/50107	Begum, Anil	C/O Salim (PAN: SYNTH9526Z)	54	0963 986 4694	2024-12-04	C/O fever – 3 days; Hodgkin's lymphoma; BP 160/82	Atorva 20 mg HS	Dr. Meenakshi Sundaram
+MRN/H2/50108	Mishra, Kavita	C/O Shanti (PAN: SYNTH7499Z)	16	0977 443 4524	2024-09-28	C/O fever – 3 days; Hodgkin's lymphoma; BP 147/80	Metformin 500 mg BD	Dr. Ramesh Kulkarni
+MRN/H3/50109	Deepak ji	C/O Dinesh (PAN: SYNTH2379Z)	14	0910 909 8209	2025-09-16	C/O fever – 3 days; Apgar score 9/10; BP 105/94	Pan-D 40 mg 1-0-0 AC	Dr. Rajeshwar Rao
+MRN/H2/50110	R. Joshi	C/O Kamla (PAN: SYNTH8145Z)	58	9.69881E+09	2024-09-06	C/O fever – 3 days; Ringer's lactate 500 mL IV; BP 105/89	Augmentin 625 Duo TDS x 7 days	Dr. Rajeshwar Rao
+MRN/H1/50111	Gupta, Lakshmi	C/O Rajan (PAN: SYNTH1025Z)	59	0938 659 0315	2024-03-05	C/O fever – 3 days; Guillain-Barre syndrome; BP 114/77	Ramipril 5 mg OD x 30 days	Dr. Meenakshi Sundaram
+MRN/H2/50112	Imran sahab	C/O Kamla (PAN: SYNTH2753Z)	50	0973 644 4607	2024-01-05	C/O fever – 3 days; Apgar score 9/10; BP 143/71	Glycomet-GP 1 mg 1-0-1	Dr. S. K. Sharma
+MRN/H1/50113	Geeta ji	C/O Rajan (PAN: SYNTH9072Z)	36	0996 477 1016	2025-05-21	C/O fever – 3 days; Apgar score 9/10; BP 130/65	Augmentin 625 Duo TDS x 7 days	Dr. Meenakshi Sundaram
+MRN/H1/50114	Verma, Harish	C/O Shanti (PAN: SYNTH7170Z)	66	0908 295 3640	2025-05-26	C/O fever – 3 days; Guillain-Barre syndrome; BP 109/86	Metformin 500 mg BD	Dr. Meenakshi Sundaram

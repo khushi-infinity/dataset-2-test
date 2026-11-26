@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-035",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-035",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">लक्ष्मी गुप्ता (S/o Kishore), Chauri Chaura 273201</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "87-8121-8134-1146"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100071"
+          }
+        ],
+        "name": [
+          {
+            "text": "Lakshmi Gupta",
+            "family": "Gupta",
+            "given": [
+              "Lakshmi"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9869919921"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2020-06-15",
+        "address": [
+          {
+            "city": "Chauri Chaura",
+            "district": "Gorakhpur",
+            "postalCode": "273201"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-035",
+        "status": "finished",
+        "period": {
+          "start": "2024-02-18",
+          "end": "2024-03-01"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Meenakshi Sundaram"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-035",
+        "code": {
+          "text": "Community Acquired Pneumonia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-035",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-035",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIExha3NobWkgR3VwdGEgUGhvbmU6IDk4Njk5MTk5MjEgQUJIQTogODctODEyMS04MTM0LTExNDY="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

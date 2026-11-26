@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-015",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-015",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">लक्ष्मी गुप्ता (S/o Salim), Varanasi Urban 221001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "63-1707-6800-5449"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2021-100031"
+          }
+        ],
+        "name": [
+          {
+            "text": "Lakshmi Gupta",
+            "family": "Gupta",
+            "given": [
+              "Lakshmi"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "0921 630 5826"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1953-06-15",
+        "address": [
+          {
+            "city": "Varanasi Urban",
+            "district": "Varanasi",
+            "postalCode": "221001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-015",
+        "status": "finished",
+        "period": {
+          "start": "2025-05-02",
+          "end": "2025-05-19"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-015",
+        "code": {
+          "text": "Acute Viral Gastroenteritis"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-015",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-015",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIExha3NobWkgR3VwdGEgUGhvbmU6IDkyMTYzMDU4MjYgQUJIQTogNjMtMTcwNy02ODAwLTU0NDk="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

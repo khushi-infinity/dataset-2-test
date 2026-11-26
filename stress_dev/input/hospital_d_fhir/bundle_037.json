@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-037",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-037",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">पूजा चौधरी (W/o Mohan), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "73-2655-4451-5335"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100075"
+          }
+        ],
+        "name": [
+          {
+            "text": "Pooja Chaudhary",
+            "family": "Chaudhary",
+            "given": [
+              "Pooja"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.14929E+09"
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1962-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-037",
+        "status": "finished",
+        "period": {
+          "start": "2024-04-06",
+          "end": "2024-04-21"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Meenakshi Sundaram"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-037",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-037",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Atorva 20 mg HS"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-037",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIFBvb2phIENoYXVkaGFyeSBQaG9uZTogOTE0OTI5NTg1NSBBQkhBOiA3My0yNjU1LTQ0NTEtNTMzNQ=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

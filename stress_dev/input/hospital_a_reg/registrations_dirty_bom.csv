@@ -1,0 +1,51 @@
+﻿uhid,patient_name,phone,abha_id,village,admit_date,discharge_date,diagnosis,medication,doctor
+MRN/H3/50000,Mohamm​ad Arif,९८२८९६६५५३,९१-४६८५-५८२६-२७०५,Khera Khurd, Near Mandir,2024-03-23,2024-04-02,Scrub typhus with meningoencephalitis,Ramipril 5 mg OD x 30 days,Dr. Rajeshwar Rao
+MRN/H3/50003,Meera ​Sharma,९६२७३११२४९,२३-११५२-७५११-१६७५,Noida Sector 62,2025-07-19,2025-08-02,Iron Deficiency Anemia,Dolo 650 mg BD x 5 days,Dr. Rajeshwar Rao
+MRN/H3/50006,Fatima​ Begum,९६२५९३६३३०,४८-५७१०-३६४१-४५११,Chauri Chaura,2025-12-30,2026-01-05,Enteric Fever (Typhoid),Pan-D 40 mg 1-0-0 AC,Dr. Farhan Qureshi
+MRN/H1/50009,Deepak​ Mishra,९८८७७५९१६०,५१-७६१३-२४२२-६७१९,Prayagraj Civil Lines,2024-07-19,2024-07-29,Iron Deficiency Anemia,Glycomet-GP 1 mg 1-0-1,Dr. Meenakshi Sundaram
+MRN/H3/50012,Imran S​iddiqui,९८९१७३२४३७,१०-१५०५-५५६३-८६७९,Noida Sector 62,2024-03-30,2024-04-14,Iron Deficiency Anemia,Atorva 20 mg HS,Dr. Meenakshi Sundaram
+MRN/H2/50015,Pooja​ Joshi,९९९००२३०७०,७९-६७३५-२८१८-१५५८,Rampur Maniharan,2024-11-18,2024-11-28,Community Acquired Pneumonia,Ecosprin 75 mg OD,Dr. Meenakshi Sundaram
+MRN/H4/50018,Sanjay​ Gupta,९५५७९८४४५२,७७-६५०७-५९२४-४९४३,Rampur Maniharan,2025-07-20,2025-08-04,Enteric Fever (Typhoid),Atorva 20 mg HS,Dr. Meenakshi Sundaram
+MRN/H2/50021,Sunit​a Devi,९९२१८९७६००,७६-४०००-३५१४-३१२८,Noida Sector 62, Near Mandir,2025-04-10,2025-04-22,Iron Deficiency Anemia,Dolo 650 mg BD x 5 days,Dr. Ramesh Kulkarni
+MRN/H2/50024,Priya​ Rani,९७६१३९००३०,५७-२७४९-८३८४-२०११,Bhitargaon,2025-03-28,2025-04-11,Guillain-Barré syndrome,Ramipril 5 mg OD x 30 days,Dr. Anita Deshmukh
+MRN/H1/50027,Anil ​Begum,९६९३९१२९६३,१२-५६०२-८५५८-६३९२,Chauri Chaura,2024-02-26,2024-03-01,Essential Hypertension,Ecosprin 75 mg OD,Dr. Anita Deshmukh
+MRN/H2/50030,Ramesh​ Joshi,९४३३१५३९१६,५५-२३०३-८६३१-६२०९,Prayagraj Civil Lines,2024-10-09,2024-10-26,Type 2 Diabetes Mellitus,Telma 40 mg OD,Dr. Meenakshi Sundaram
+MRN/H4/50033,Geeta​ Nair,९९८९४९८८०३,५९-६४५०-८२८२-४५०५,Varanasi Urban,2025-06-24,2025-07-09,Essential Hypertension,Augmentin 625 Duo TDS x 7 days,Dr. Meenakshi Sundaram
+MRN/H3/50036,Vikram​ Thakur,९४००१९७३४९,४१-४०९४-३५१५-९७४७,Noida Sector 62,2024-01-23,2024-01-27,Type 2 Diabetes Mellitus,Glycomet-GP 1 mg 1-0-1,Dr. Rajeshwar Rao
+MRN/H4/50039,Neha ​Kumar,९८१८७६२०३५,७०-३८२६-७२५६-३७३५,Prayagraj Civil Lines,2025-07-26,2025-07-31,Dengue Fever,Dolo 650 mg BD x 5 days,Dr. Farhan Qureshi
+MRN/H2/50042,Rajesh​ Kumar,९३०१३२७२१९,७५-४०५७-९०५५-४५०९,Khera Khurd, Near Mandir,2025-03-09,2025-03-25,Acute Viral Gastroenteritis,Azee 500 mg OD x 3 days,Dr. Farhan Qureshi
+MRN/H4/50045,Sures​h Arif,९१३२०६६७७५,३०-५१३४-९२१४-२८१२,Bhitargaon,2024-05-27,2024-06-02,Enteric Fever (Typhoid),Dolo 650 mg BD x 5 days,Dr. Ramesh Kulkarni
+MRN/H4/50048,Kavita​ Mishra,९०९३६३७४०३,१६-४५८७-३७९४-६३३३,Khera Khurd,2025-05-01,2025-05-02,Wilson's disease,Atorva 20 mg HS,Dr. Anita Deshmukh
+MRN/H3/50051,Lakshm​i Gupta,९२४७६५४२८३,६१-९५४९-३५७८-६०३६,Chauri Chaura,2025-05-19,2025-06-02,Type 2 Diabetes Mellitus,Azee 500 mg OD x 3 days,Dr. Ramesh Kulkarni
+MRN/H2/50054,Harish​ Verma,९९४५७८३९८६,१८-४९३०-११२०-१९२८,Khera Khurd,2024-10-10,2024-10-24,Acute Viral Gastroenteritis,Pan-D 40 mg 1-0-0 AC,Dr. Rajeshwar Rao
+MRN/H2/50057,Asha ​Singh,९२२६४७१००६,६३-८४७५-६९९९-४७९०,Noida Sector 62,2024-07-27,2024-07-28,Type 2 Diabetes Mellitus,Pan-D 40 mg 1-0-0 AC,Dr. S. K. Sharma
+MRN/H4/50060,Mohamma​d Yadav,९४८१७५९२५७,७१-९७३५-३५२०-५९१६,Bhitargaon,2024-12-10,2024-12-20,Enteric Fever (Typhoid),Ecosprin 75 mg OD,Dr. Farhan Qureshi
+MRN/H3/50063,Meera ​Sharma,९१७४३४८०८३,५३-८९८७-२५३९-८८३९,Noida Sector 62, Near Mandir,2024-11-10,2024-11-24,Dengue Fever,Dolo 650 mg BD x 5 days,Dr. Ramesh Kulkarni
+MRN/H2/50066,Fatima​ Sharma,९९५५८२२१४१,२३-७२८९-६१६२-३६४९,Prayagraj Civil Lines,2024-08-22,2024-09-07,Acute Viral Gastroenteritis,Glycomet-GP 1 mg 1-0-1,Dr. Anita Deshmukh
+MRN/H4/50069,Deepak ​Siddiqui,९४३७९९०७९२,५४-६५७०-८६८२-१४४४,Barabanki,2025-07-10,2025-07-17,Iron Deficiency Anemia,Azee 500 mg OD x 3 days,Dr. Anita Deshmukh
+MRN/H3/50072,Imran​ Devi,९०७८३६००५९,५२-७३२४-७४२३-३५७६,Noida Sector 62,2024-11-22,2024-12-07,Scrub typhus with meningoencephalitis,Ecosprin 75 mg OD,Dr. Farhan Qureshi
+MRN/H4/50075,Pooja C​haudhary,९१४९२९५८५५,७३-२६५५-४४५१-५३३५,Barabanki,2024-04-06,2024-04-21,Iron Deficiency Anemia,Atorva 20 mg HS,Dr. Meenakshi Sundaram
+MRN/H1/50078,Sanjay ​Kulkarni,९१९७४२९०१५,९९-११३६-२१०२-८२२३,Prayagraj Civil Lines,2025-09-09,2025-09-23,Community Acquired Pneumonia,Atorva 20 mg HS,Dr. Rajeshwar Rao
+MRN/H2/50081,Sunita​ Patel,९४३५३६३३१२,७२-७००५-८८४९-६७९६,Rampur Maniharan,2024-04-19,2024-05-02,Acute Viral Gastroenteritis,Dolo 650 mg BD x 5 days,Dr. Rajeshwar Rao
+MRN/H4/50084,Priya​ Nair,९९३४९२१७६३,७८-८३९३-१८७०-१०९६,Varanasi Urban, Near Mandir,2024-01-15,2024-01-16,Iron Deficiency Anemia,Pan-D 40 mg 1-0-0 AC,Dr. Farhan Qureshi
+MRN/H2/50087,Anil ​Begum,९४८१७२६३७६,८८-५०६४-८७०१-२४१७,Prayagraj Civil Lines,2025-05-23,2025-05-25,Dengue Fever,Augmentin 625 Duo TDS x 7 days,Dr. Meenakshi Sundaram
+MRN/H4/50090,Ramesh​ Joshi,९६२३७०७५५६,४३-५७६७-९०३६-२३२९,Chauri Chaura,2024-09-11,2024-09-12,Acute Viral Gastroenteritis,Atorva 20 mg HS,Dr. Farhan Qureshi
+MRN/H3/50093,Geeta​ Nair,९३५०४५००७३,११-४३९९-२३५७-५६६६,Barabanki,2024-06-24,2024-07-01,Iron Deficiency Anemia,Pan-D 40 mg 1-0-0 AC,Dr. Rajeshwar Rao
+MRN/H2/50096,Vikram​ Thakur,९१६९८३३२५८,२६-७०६८-६५७५-१५८८,Bhitargaon,2025-06-23,2025-07-09,Takayasu arteritis,Telma 40 mg OD,Dr. Rajeshwar Rao
+MRN/H3/50099,Neha ​Kumar,९२१०७५७७६७,३३-९०२७-३०५४-८०४२,Barabanki,2024-09-09,2024-09-13,Enteric Fever (Typhoid),Augmentin 625 Duo TDS x 7 days,Dr. Anita Deshmukh
+MRN/H4/50102,Rajes​h Iyer,९०५९८३३०९०,६९-८८८९-५४०४-३०४४,Khera Khurd,2024-10-25,2024-11-12,Iron Deficiency Anemia,Azee 500 mg OD x 3 days,Dr. Anita Deshmukh
+MRN/H2/50105,Suresh​ Yadav,९१५०६४६७८२,७३-३८४२-९४७१-६६७४,Rampur Maniharan, Near Mandir,2024-10-17,2024-10-23,Essential Hypertension,Pan-D 40 mg 1-0-0 AC,Dr. Farhan Qureshi
+MRN/H2/50108,Kavita​ Mishra,९९७६९५९५३०,५१-४०६९-६९४८-८१६०,Rampur Maniharan,2024-09-28,2024-10-11,Essential Hypertension,Metformin 500 mg BD,Dr. Ramesh Kulkarni
+MRN/H1/50111,Lakshm​i Gupta,९७८०५६३३६८,२२-७२५५-७७४७-२३८३,Khera Khurd,2024-03-05,2024-03-12,Enteric Fever (Typhoid),Ramipril 5 mg OD x 30 days,Dr. Meenakshi Sundaram
+MRN/H1/50114,Harish​ Verma,९१३५५८९९४२,५५-८१८३-५५०३-५६१३,Prayagraj Civil Lines,2025-05-26,2025-05-28,Essential Hypertension,Metformin 500 mg BD,Dr. Meenakshi Sundaram
+MRN/H2/50117,Asha ​Singh,९५५९५८०४०३,६२-५१६३-८१७५-६९३१,Chauri Chaura,2025-04-28,2025-05-08,Acute Viral Gastroenteritis,Dolo 650 mg BD x 5 days,Dr. Anita Deshmukh
+MRN/H3/50000,Mohamm​ad Arif,९८२८९६६५५३,९१-४६८५-५८२६-२७०५,Khera Khurd,2024-03-23,2024-04-02,Scrub typhus with meningoencephalitis,Ramipril 5 mg OD x 30 days,Dr. Rajeshwar Rao
+MRN/H3/50003,Meera ​Sharma,९६२७३११२४९,२३-११५२-७५११-१६७५,Noida Sector 62,2025-07-19,2025-08-02,Iron Deficiency Anemia,Dolo 650 mg BD x 5 days,Dr. Rajeshwar Rao
+MRN/H3/50006,Fatima​ Begum,९६२५९३६३३०,४८-५७१०-३६४१-४५११,Chauri Chaura, Near Mandir,2025-12-30,2026-01-05,Enteric Fever (Typhoid),Pan-D 40 mg 1-0-0 AC,Dr. Farhan Qureshi
+MRN/H1/50009,Deepak​ Mishra,९८८७७५९१६०,५१-७६१३-२४२२-६७१९,Prayagraj Civil Lines,2024-07-19,2024-07-29,Iron Deficiency Anemia,Glycomet-GP 1 mg 1-0-1,Dr. Meenakshi Sundaram
+MRN/H3/50012,Imran S​iddiqui,९८९१७३२४३७,१०-१५०५-५५६३-८६७९,Noida Sector 62,2024-03-30,2024-04-14,Iron Deficiency Anemia,Atorva 20 mg HS,Dr. Meenakshi Sundaram
+MRN/H2/50015,Pooja​ Joshi,९९९००२३०७०,७९-६७३५-२८१८-१५५८,Rampur Maniharan,2024-11-18,2024-11-28,Community Acquired Pneumonia,Ecosprin 75 mg OD,Dr. Meenakshi Sundaram
+MRN/H4/50018,Sanjay​ Gupta,९५५७९८४४५२,७७-६५०७-५९२४-४९४३,Rampur Maniharan,2025-07-20,2025-08-04,Enteric Fever (Typhoid),Atorva 20 mg HS,Dr. Meenakshi Sundaram
+MRN/H2/50021,Sunit​a Devi,९९२१८९७६००,७६-४०००-३५१४-३१२८,Noida Sector 62,2025-04-10,2025-04-22,Iron Deficiency Anemia,Dolo 650 mg BD x 5 days,Dr. Ramesh Kulkarni
+MRN/H2/50024,Priya​ Rani,९७६१३९००३०,५७-२७४९-८३८४-२०११,Bhitargaon,2025-03-28,2025-04-11,Guillain-Barré syndrome,Ramipril 5 mg OD x 30 days,Dr. Anita Deshmukh
+MRN/H1/50027,Anil ​Begum,९६९३९१२९६३,१२-५६०२-८५५८-६३९२,Chauri Chaura, Near Mandir,2024-02-26,2024-03-01,Essential Hypertension,Ecosprin 75 mg OD,Dr. Anita Deshmukh

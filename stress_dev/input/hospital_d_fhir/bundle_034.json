@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-034",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-034",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">दीपक सिद्दीकी (C/O Salim), Barabanki 225001</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "54-6570-8682-1444"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2023-100069"
+          }
+        ],
+        "name": [
+          {
+            "text": "Deepak Siddiqui",
+            "family": "Siddiqui",
+            "given": [
+              "Deepak"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9.43799E+09"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1991-06-15",
+        "address": [
+          {
+            "city": "Barabanki",
+            "district": "Barabanki",
+            "postalCode": "225001"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-034",
+        "status": "finished",
+        "period": {
+          "start": "2025-07-10",
+          "end": "2025-07-17"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-034",
+        "code": {
+          "text": "Iron Deficiency Anemia"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-034",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Azee 500 mg OD x 3 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-034",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIERlZXBhayBTaWRkaXF1aSBQaG9uZTogOTQzNzk5MDc5MiBBQkhBOiA1NC02NTcwLTg2ODItMTQ0NA=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

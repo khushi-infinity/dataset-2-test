@@ -1,0 +1,104 @@
+{
+  "resourceType": "Bundle",
+  "id": "yp-bundle-014",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "pat-014",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">दीपक सिद्दीकी (S/o Rajan), Noida Sector 62 201309</div>"
+        },
+        "identifier": [
+          {
+            "system": "https://healthid.ndhm.gov.in",
+            "value": "80-4276-3919-8452"
+          },
+          {
+            "system": "urn:yp:uhid",
+            "value": "UHID-YP-2025-100029"
+          }
+        ],
+        "name": [
+          {
+            "text": "Deepak Siddiqui",
+            "family": "Siddiqui",
+            "given": [
+              "Deepak"
+            ]
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "9382676838"
+          }
+        ],
+        "gender": "male",
+        "birthDate": "2018-06-15",
+        "address": [
+          {
+            "city": "Noida Sector 62",
+            "district": "Gautam Buddha Nagar",
+            "postalCode": "201309"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-014",
+        "status": "finished",
+        "period": {
+          "start": "2025-07-12",
+          "end": "2025-07-16"
+        },
+        "participant": [
+          {
+            "individual": {
+              "display": "Dr. Anita Deshmukh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-014",
+        "code": {
+          "text": "Enteric Fever (Typhoid)"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med-014",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Dolo 650 mg BD x 5 days"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc-014",
+        "status": "current",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "data": "RGlzY2hhcmdlIHNsaXAgZm9yIERlZXBhayBTaWRkaXF1aSBQaG9uZTogOTM4MjY3NjgzOCBBQkhBOiA4MC00Mjc2LTM5MTktODQ1Mg=="
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
